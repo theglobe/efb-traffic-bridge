@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+debug.log
+*.log
+
+# Secrets and local settings
+hotspot-wifi.txt
+*.local.env
+.claude/settings.local.json

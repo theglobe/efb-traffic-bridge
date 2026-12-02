@@ -1,0 +1,6 @@
+# Line endings: LF in the repository and in each checkout, on all systems.
+# Shell scripts with CRLF do not run on Linux.
+* text=auto eol=lf
+
+# Windows batch files need CRLF.
+*.bat text eol=crlf

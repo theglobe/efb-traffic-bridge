@@ -1,0 +1,11 @@
+[Unit]
+Description=ADS-B decoder (RTL-SDR, 1090 MHz)
+
+[Service]
+EnvironmentFile=%h/.config/adsb-gdl90/env
+ExecStart=%h/adsb-gdl90/run-decoder.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
