@@ -176,7 +176,7 @@ If no known network connects in about 25 seconds (75 seconds while a connection 
 - If the phone hotspot stops, the Pi tries to connect to the phone again. It does not start its own hotspot.
 - If the Wi-Fi radio of the Pi stops, the Pi does not recover it. Switch the power of the Pi off and on, on the ground only.
 
-The scripts set the Wi-Fi band to 2.4 GHz (`band bg`), because the installed adapter supports 2.4 GHz only. The phone hotspot must therefore use 2.4 GHz.
+The scripts set the Wi-Fi band to 2.4 GHz (`band bg`). This is a choice for maximum compatibility: all Wi-Fi adapters and devices support 2.4 GHz. The phone hotspot must therefore use 2.4 GHz.
 
 ### 3.5.1 Data transmission
 
